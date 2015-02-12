@@ -2,7 +2,7 @@ Welcome to the PHRAME wiki!
 
 PHRAME is a Parallel Multicore Embedded Hypervisor. A Software Defined Operating System (SDos) per se.
 
-It is an real-time Application Specific Operating System (ASOS) - specific to Operating System Virtualization. RTLinux is the real-time core.
+A real-time Application Specific Operating System (ASOS) - specific to Operating System Virtualization. RTLinux is the real-time core.
 
 The Multicore Association API (MCAPI) is used for entire communication between Hypervisor and VMs, and inter-VMs.
 
