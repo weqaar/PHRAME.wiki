@@ -1,6 +1,6 @@
 Welcome to the PHRAME wiki!
 
-PHRAME is a Parallel Multicore Embedded Hypervisor. A Software Defined Operating System (SDos) per se.
+PHRAME is a Parallel Multicore Embedded Distributed Hypervisor that horizontally scales over RDMA.
 
 A real-time Application Specific Operating System (ASOS [1]) - specific to Operating System Virtualization.
 
@@ -10,15 +10,8 @@ The task management is handled by MTAPI (todo) and resources are managed by MRAP
 
 PHRAME has a distributed Task Management and Resource Management architecture in contrast to the traditional OS management.
 
-
-![PHRAME Architecture](https://sites.google.com/site/weqaar/Home/files/architecture.png)
-
-
 A detailed architecture is explained in the figure below, more textual description will be put in here as we go along.
-
-
-![Detailed Architecture](https://sites.google.com/site/weqaar/Home/files/architecture-detailed.png)
 
 REFERENCES:
 [1] http://ecos.sourceware.org/docs.html
-[2] https://bitbucket.org/hollisb/openmcapi/wiki/Home
+[2] https://docs.openmc.org/en/stable/pythonapi/index.html
